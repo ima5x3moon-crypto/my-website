@@ -139,6 +139,17 @@ br.sp{display:none}
 .links a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 20px;background:#fff}
 .links a:hover{border-color:var(--gold);color:var(--gold-deep)}
 
+/* SNS */
+.sns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:760px;margin:0 auto}
+.sns-card{position:relative;display:flex;flex-direction:column;gap:2px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 48px 18px 22px;transition:border-color .2s ease,transform .2s ease}
+.sns-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.sns-card .nm{font-family:var(--f-display);font-size:18px;letter-spacing:.08em;color:var(--ink);display:flex;align-items:center;gap:10px}
+.sns-card .nm em{font-style:normal;font-family:var(--f-body);font-size:11.5px;letter-spacing:.1em;color:#fff;background:#06C755;border-radius:999px;padding:0 10px;line-height:1.8}
+.sns-card .ds{font-size:13.5px;color:var(--ink-soft);line-height:1.8}
+.sns-card .go{position:absolute;right:20px;top:50%;translate:0 -50%;font-family:var(--f-latin);font-size:20px;color:var(--gold)}
+.sns-card.line{border-color:#06C755;background:#F3FBF6}
+@media (max-width:640px){.sns{grid-template-columns:1fr}}
+
 /* おねがい */
 .please{max-width:600px;margin:0 auto;font-size:15px;color:var(--ink-soft);line-height:2.1;border-left:2px solid var(--gold);padding:4px 0 4px 22px}
 .please b{display:block;font-family:var(--f-display);font-weight:500;color:var(--ink);font-size:17px;margin-bottom:6px;letter-spacing:.1em}
@@ -184,7 +195,7 @@ footer .org{font-family:var(--f-display);font-size:20px;color:var(--ink);letter-
     <p class="hero-lead">思考だけでは変わらなかった人へ。<br>エネルギーまで視て整える、<br class="sp">潜在意識の書き換え。</p>
     <p class="byline">著者 ／ 視える潜在意識コーチ<b>まきろん</b></p>
     <nav class="toc" aria-label="ページ内メニュー">
-      <a href="#session">個人セッション</a><a href="#seminar">定番の会</a><a href="#keizoku">3か月継続</a><a href="#history">これまでの会</a><a href="#profile">プロフィール</a>
+      <a href="#session">個人セッション</a><a href="#seminar">定番の会</a><a href="#keizoku">3か月継続</a><a href="#history">これまでの会</a><a href="#profile">プロフィール</a><a href="#sns">SNS</a>
     </nav>
   </div>
 </header>
@@ -331,11 +342,6 @@ footer .org{font-family:var(--f-display);font-size:20px;color:var(--ink);letter-
         <p class="name">まきろん</p>
         <p class="bio">1992年生まれ、2児の母。<br>生まれつき視える力を持ち、この10年で6,500件以上のセッションを行う。見えない世界を、地に足のついたふつうの言葉で翻訳するのが得意。答えを渡すのではなく、自分で内側を整える力を届けている。</p>
         <p class="book">著書『周波数を上げる教科書』（徳間書店）1万6千部</p>
-        <div class="links">
-          <a href="https://www.instagram.com/maki_ron_kouka/" target="_blank" rel="noopener">Instagram</a>
-          <a href="https://note.com/makiron893" target="_blank" rel="noopener">note</a>
-          <a href="https://lin.ee/rILAM3j" target="_blank" rel="noopener">公式LINE</a>
-        </div>
       </div>
     </div>
   </section>
@@ -345,6 +351,44 @@ footer .org{font-family:var(--f-display);font-size:20px;color:var(--ink);letter-
       <div class="please">
         <b>おねがい</b>
         私のセッションは「世界は自分がつくっている」という考え方が前提です。人生の決断をすべて委ねたいご相談や、依存的なご相談はご遠慮いただいています。あなたが自分の足で進んでいけるよう、全力でサポートします。
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="sns">
+    <div class="wrap">
+      <div class="sec-title"><span class="latin">SNS</span><h2>各種SNSはこちら</h2></div>
+      <div class="sns">
+        <a class="sns-card line" href="https://lin.ee/rILAM3j" target="_blank" rel="noopener">
+          <span class="nm">公式LINE<em>特典あり</em></span>
+          <span class="ds">セミナー・セッションの最新のお知らせ</span>
+          <span class="go">→</span>
+        </a>
+        <a class="sns-card" href="https://www.instagram.com/maki_ron_kouka/" target="_blank" rel="noopener">
+          <span class="nm">Instagram</span>
+          <span class="ds">潜在意識とエネルギーの使い方を解説</span>
+          <span class="go">→</span>
+        </a>
+        <a class="sns-card" href="https://www.threads.com/@maki_ron_kouka" target="_blank" rel="noopener">
+          <span class="nm">Threads</span>
+          <span class="ds">日々の気づきとメッセージ</span>
+          <span class="go">→</span>
+        </a>
+        <a class="sns-card" href="https://note.com/makiron893" target="_blank" rel="noopener">
+          <span class="nm">note</span>
+          <span class="ds">じっくり読める読みもの</span>
+          <span class="go">→</span>
+        </a>
+        <a class="sns-card" href="https://stand.fm/channels/5fc0584fc646546590423e1d" target="_blank" rel="noopener">
+          <span class="nm">stand.fm</span>
+          <span class="ds">耳で聴く音声配信</span>
+          <span class="go">→</span>
+        </a>
+        <a class="sns-card" href="https://ameblo.jp/makioneness/" target="_blank" rel="noopener">
+          <span class="nm">アメブロ</span>
+          <span class="ds">これまでのブログ</span>
+          <span class="go">→</span>
+        </a>
       </div>
     </div>
   </section>
