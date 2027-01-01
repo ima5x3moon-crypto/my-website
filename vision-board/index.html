@@ -197,6 +197,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;
 .price dt{white-space:nowrap}
 .nb{display:inline-block}
 @media (max-width:640px){.price dl{grid-template-columns:1fr;gap:2px}.price dt{font-size:13px;margin-top:10px}.price dd{text-wrap:pretty}.apply h2{font-size:21px;letter-spacing:.06em}.hero h1{font-size:25px}.lead-strong{font-size:16.5px;line-height:2.2}}
+/* ごあいさつ：読みやすい書体と行間（2027-01-01） */
+.letter .narrow.greet{font-family:var(--f-body);font-weight:500;font-size:17px;line-height:2.15;letter-spacing:.06em;gap:34px;text-align:center}
+.letter .greet .first{font-family:var(--f-display);font-size:23px;line-height:1.9;letter-spacing:.08em;margin-bottom:6px}
+.letter .greet .key{font-family:var(--f-display);font-weight:700;font-size:21px;line-height:1.9}
+.letter .greet .about{border-top:1px solid var(--line);padding-top:40px;margin-top:8px}
+.letter .greet .about .mark{font-weight:700}
+@media (max-width:640px){.letter .narrow.greet{font-size:16px;line-height:2.1;letter-spacing:.04em;gap:30px}.letter .greet .first{font-size:21px}.letter .greet .key{font-size:19.5px}}
 </style>
 
 <header class="hero">
@@ -213,13 +220,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;
 
 <main>
   <section class="sec letter">
-    <div class="narrow">
-      <p class="first">皆さまこんにちは、まきろんです。</p>
-      <p>皆さまはビジョンボードはご存じでしょうか。<br>潜在意識に理想とするビジョンを可視化し、その現実を引き寄せるボードです。</p>
-      <p>これまで、ビジョンボードを作ったけれど飾って終わってしまった。<br>叶えたいことはあるのに、今の現実からみてどこか遠くに感じる。<br>そんな経験はありませんか？</p>
-      <p>思い描いた未来が遠く感じるのは、ビジョンがまだ潜在意識にインストールされていないからかもしれません。</p>
-      <p>ハートで感じて、潜在意識に届いたとき、ビジョンは「いつかの夢」から<span class="mark">「私の未来」</span>に変わっていきます。</p>
-      <p>この講座は、<span class="mark">「ビジョンが叶う」ボードの作り方</span>を学び、潜在意識にビジョンを伝えるエネルギーワークを受け取り実践する講座です。</p>
+    <div class="narrow greet">
+      <p class="first">皆さまこんにちは、<br class="sp">まきろんです。</p>
+      <p>皆さまはビジョンボードは<br>ご存じでしょうか。</p>
+      <p>潜在意識に<br class="sp">理想とするビジョンを可視化し、<br>その現実を引き寄せるボードです。</p>
+      <p>これまで、<br class="sp">ビジョンボードを作ったけれど<br>飾って終わってしまった。</p>
+      <p>叶えたいことはあるのに、<br>今の現実からみて<br class="sp">どこか遠くに感じる。</p>
+      <p class="key">そんな経験はありませんか？</p>
+      <p>思い描いた未来が遠く感じるのは、<br>ビジョンがまだ潜在意識に<br>インストールされていないから<br class="sp">かもしれません。</p>
+      <p>ハートで感じて、<br class="sp">潜在意識に届いたとき、<br>ビジョンは「いつかの夢」から</p>
+      <p class="key"><span class="mark">「私の未来」</span>に<br class="sp">変わっていきます。</p>
+      <p class="about">この講座は、<br><span class="mark">「ビジョンが叶う」ボードの作り方</span>を学び、<br>潜在意識にビジョンを伝える<br class="sp">エネルギーワークを<br>受け取り実践する講座です。</p>
     </div>
   </section>
 
